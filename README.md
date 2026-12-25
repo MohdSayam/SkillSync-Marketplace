@@ -1,6 +1,6 @@
 # SkillSync Marketplace
 
-A freelance marketplace web application built with Flask. Connects businesses with skilled freelancers for project-based work.
+A Flask marketplace where clients post projects, freelancers submit proposals and both can track hiring decisions.
 
 ## Features
 
@@ -37,7 +37,7 @@ A freelance marketplace web application built with Flask. Connects businesses wi
 ## Project Structure
 
 ```
-SkillSync-MarketPlace/
+SkillSync-Marketplace/
 ├── main.py                 # Application entry point
 ├── requirements.txt        # Python dependencies
 ├── controller/
@@ -61,8 +61,8 @@ SkillSync-MarketPlace/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/MohdSayam/SkillSync-MarketPlace.git
-cd SkillSync-MarketPlace
+git clone https://github.com/MohdSayam/SkillSync-Marketplace.git
+cd SkillSync-Marketplace
 ```
 
 ### 2. Create virtual environment
